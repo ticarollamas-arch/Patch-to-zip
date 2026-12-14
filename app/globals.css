@@ -1,0 +1,15 @@
+:root{--bg:#0a0614;--card:#150d2b;--line:#3b2566;--text:#f3efff;--muted:#b9a8e8;--accent:#8b5cf6;--accent2:#38bdf8}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(900px 500px at 80% -10%,#3b1470,transparent),var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:980px;margin:0 auto;padding:20px 16px 48px}h1{font-size:clamp(28px,6vw,44px);margin:8px 0}h2{margin-top:0}
+.badge{display:inline-block;border:1px solid var(--accent);color:var(--accent2);border-radius:999px;padding:4px 12px;font-size:12px;letter-spacing:.12em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:16px 0;box-shadow:0 10px 40px #0008}
+label{display:block;margin:10px 0;color:var(--muted)}input,textarea{width:100%;margin-top:6px;background:#0d0820;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px;font:inherit}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}button{background:#241447;color:var(--text);border:1px solid var(--accent);border-radius:10px;padding:11px 16px;font:inherit;cursor:pointer;min-height:44px}
+button.primary{background:linear-gradient(90deg,var(--accent),#6d28d9);font-weight:700}button:disabled{opacity:.45;cursor:not-allowed}
+.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin:16px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}.stat strong{display:block;font-size:26px;color:var(--accent2)}.stat span{color:var(--muted);font-size:13px}
+.files,.findings{list-style:none;padding:0;max-height:320px;overflow:auto}.files li,.findings li{padding:9px 10px;border-bottom:1px solid var(--line);word-break:break-word}
+.findings li{cursor:pointer}.findings li.sel{background:#241447}.findings span,.files span{color:var(--muted);font-size:13px;display:block}
+code{color:#c4b5fd}pre{background:#0d0820;border:1px solid var(--line);border-radius:10px;padding:12px;overflow:auto;white-space:pre-wrap;word-break:break-word}
+.evidence{border:1px solid var(--accent2);border-radius:12px;padding:14px;margin-top:12px}.check{display:flex;gap:10px;align-items:center}.check input{width:auto}
+footer{text-align:center;color:var(--muted);margin-top:28px}
